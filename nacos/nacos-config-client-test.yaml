@@ -1,0 +1,2 @@
+config:
+    info: nacos-config-client-test.yaml  version=1
