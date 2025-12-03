@@ -1,0 +1,14 @@
+# JetBrains IDE
+/shelf/
+/workspace.xml
+
+# HTTP Client requests
+/httpRequests/
+
+# Database sources
+/dataSources/
+/dataSources.local.xml
+
+# Java
+*.class
+/target/
